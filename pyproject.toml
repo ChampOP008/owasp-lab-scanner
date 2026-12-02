@@ -1,0 +1,9 @@
+[project]
+name = "owasp-lab-scanner"
+version = "1.1.0"
+description = "TypeScript & Python OWASP Top 10 HTTP header and DOM XSS lab scanner"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+owasp-scan = "engine.owasp_scanner:main"

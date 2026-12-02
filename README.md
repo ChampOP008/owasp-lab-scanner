@@ -1,29 +1,44 @@
 <div align="center">
 
-# 🌐 AppShield OWASP
+# 🛡️ AppShield OWASP Lab Scanner
 
-**Defensive Web Application Lab Scanner & OWASP Top 10 Remediation Auditor**
+**TypeScript Dashboard + Python CLI for OWASP Top 10 Security Header & DOM XSS Lab Auditing**
 
-[![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![OWASP](https://img.shields.io/badge/Focus-OWASP_Top_10-10B981?style=for-the-badge)](#)
-[![Netlify Ready](https://img.shields.io/badge/Netlify-Ready-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://www.netlify.com/)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![OWASP](https://img.shields.io/badge/OWASP-Top_10-10B981?style=for-the-badge&logo=owasp&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 </div>
 
 ---
 
-## 🎯 Features
-- **HTTP Security Header Audit**: Flags missing `Content-Security-Policy`, `Strict-Transport-Security`, `X-Frame-Options`, `HttpOnly`/`Secure` cookie flags, wildcard CORS, and server fingerprinting.
-- **HTML & DOM Sink Analysis**: Detects mixed-content `http://` scripts and `.innerHTML` / `eval()` DOM XSS sinks in lab templates.
-- **Hardened Config Generator**: One-click copy of hardened security header config + JSON report export.
+## 🎯 Overview
+AppShield OWASP pairs an interactive **TypeScript + React** lab auditor with a **Python 3 CLI (`engine/owasp_scanner.py`)** to inspect HTTP response headers, cookie flags, wildcard CORS rules, mixed content, and DOM XSS sinks (`innerHTML`, `eval`).
 
-## 💻 Run Locally
+> Designed strictly for local labs and staging applications you own (`localhost` / `127.0.0.1`).
+
+---
+
+## 💻 Quick Start
+
+### Web Dashboard (TypeScript + React)
 ```bash
 git clone https://github.com/ChampOP008/owasp-lab-scanner.git
 cd owasp-lab-scanner
 npm install
 npm run dev
 ```
+
+### Python CLI & Hardening Check
+```bash
+python3 -m engine.owasp_scanner
+python3 -m engine.owasp_scanner --lab-url http://127.0.0.1:8080 --json
+python3 -m unittest discover -s tests -v
+```
+
+---
 
 ## 👤 Author
 **Abhay Dinesh Naik** — [github.com/ChampOP008](https://github.com/ChampOP008) · `nabhay858@gmail.com`
