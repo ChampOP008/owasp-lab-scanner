@@ -4,6 +4,8 @@
 
 **TypeScript Dashboard + Python CLI for OWASP Top 10 Security Header & DOM XSS Lab Auditing**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-owasp--scanner--abhay.netlify.app-10B981?style=for-the-badge&logo=netlify&logoColor=white)](https://owasp-scanner-abhay.netlify.app)
+[![CI](https://img.shields.io/github/actions/workflow/status/ChampOP008/owasp-lab-scanner/ci.yml?branch=main&style=for-the-badge&label=CI_Build)](https://github.com/ChampOP008/owasp-lab-scanner/actions)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
